@@ -1,1 +1,0 @@
-Simulación de la corriente de vacio
