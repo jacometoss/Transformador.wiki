@@ -1,1 +1,1 @@
-![](https://ibb.co/b3MK9e)## ### Los códigos fuentes utilizados para obtener las corrientes de vacío en las unidades monofásica 127 V / 220 V para la plataforma Scilab 
+![](https://ibb.co/b3MK9e) 
